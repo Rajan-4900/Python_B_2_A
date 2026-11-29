@@ -37,7 +37,7 @@ print(student)
 print(student["City"])
 
 print()
-# 1. len() — Count items
+# len() — Count items
 # len() counts how many key-value pairs are present in a dictionary.
 print(len(student))
 
@@ -45,3 +45,13 @@ print()
 # keys() — Get all keys
 # keys() returns all the keys present in the dictionary.
 print(student.keys())
+
+print()
+# values() — Get all values
+# The values() method returns all the values from a dictionary.
+print(student.values())
+
+print()
+# items() — Get keys and values together
+# The items() method returns every key-value pair as a tuple.
+print(student.items())
