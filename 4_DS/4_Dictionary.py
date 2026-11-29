@@ -55,3 +55,13 @@ print()
 # items() — Get keys and values together
 # The items() method returns every key-value pair as a tuple.
 print(student.items())
+
+print()
+# get() — Access a value safely
+# We normally access a value using its key:
+print(student["Name"])      # this will gives the output becaus this key is there in the dict
+# print(student["Class"])     # this gives error because this key is not there in dict
+# for this above error to avoice this we use get()
+print(student.get("Name"))
+print(student.get("Class"))     # this will not give error but in the output it will give "None"
+print(student.get("Class", "Key Not Created"))      # this is the default value given instead of error or None
