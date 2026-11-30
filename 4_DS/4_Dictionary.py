@@ -65,3 +65,10 @@ print(student["Name"])      # this will gives the output becaus this key is ther
 print(student.get("Name"))
 print(student.get("Class"))     # this will not give error but in the output it will give "None"
 print(student.get("Class", "Key Not Created"))      # this is the default value given instead of error or None
+
+print()
+# update() — Add or update multiple items
+# The update() method can add new key-value pairs and update existing ones.
+student.update({"Course": "CSE"})
+print(student)
+print(student["Course"])
