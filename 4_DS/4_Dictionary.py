@@ -69,6 +69,13 @@ print(student.get("Class", "Key Not Created"))      # this is the default value 
 print()
 # update() — Add or update multiple items
 # The update() method can add new key-value pairs and update existing ones.
-student.update({"Course": "CSE"})
+student.update({"Course": "CSE"})           # update() can add new keys and update existing keys in one operation.
 print(student)
 print(student["Course"])
+
+print()
+# pop() — Remove an item using its key
+# pop() removes the specified key and returns its value.
+print(f"before poping the key : {student}")
+student.pop("Course")
+print(f"After Poping the key : {student}")
