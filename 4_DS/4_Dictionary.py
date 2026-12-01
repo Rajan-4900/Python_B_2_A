@@ -79,3 +79,13 @@ print()
 print(f"before poping the key : {student}")
 student.pop("Course")
 print(f"After Poping the key : {student}")
+
+# remove = student.pop("Course")
+# print(remove)
+
+print()
+# popitem() — Remove the last inserted item
+# In modern Python, popitem() removes the last inserted key-value pair.
+print(student.popitem())        # it will removes the recently added key value pair
+print(student)
+
