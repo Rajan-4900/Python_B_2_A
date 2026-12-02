@@ -100,3 +100,16 @@ print(student)
 
 student.setdefault("teacher" , "maths")         # Here, "teacher" was missing, so Python added it.
 print(student)
+
+print()
+# copy() — Copy a dictionary
+# copy() creates a separate, shallow copy of the dictionary.
+student1 = student.copy()
+print(student1)
+print(student)
+
+print()
+# updating the shallow copy dictionary student1
+student1["Age"] = 25
+print(student1)
+print(student)
