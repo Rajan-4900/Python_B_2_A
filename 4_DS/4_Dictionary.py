@@ -89,3 +89,14 @@ print()
 print(student.popitem())        # it will removes the recently added key value pair
 print(student)
 
+print()
+# setdefault() — Get a value or add a default
+# setdefault() works like this:
+# - If the key exists → returns its current value.
+# - If the key doesn't exist → adds the key with the given default value and returns it.
+student.setdefault("Age", 25)       # the vaues is not changed because this key exists in the dict 
+# and it will returns the same value (Even though we gave 25, the existing value 21 is not changed.)
+print(student)
+
+student.setdefault("teacher" , "maths")         # Here, "teacher" was missing, so Python added it.
+print(student)
