@@ -113,3 +113,10 @@ print()
 student1["Age"] = 25
 print(student1)
 print(student)
+
+print()
+# clear() — Remove all items
+# clear() removes every item from the dictionary.
+student1.clear()
+print(student1)
+print(student)
