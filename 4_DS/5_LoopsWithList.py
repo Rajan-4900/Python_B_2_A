@@ -4,3 +4,9 @@ fruits = ["Apple", "Mango", "Banana", "Orange"]
 for fruit in fruits :
     print(fruit)
 # The loop stops when all items are completed.
+
+print()
+# Loop through a List with Index
+# What if we want to print both the index and the value?
+for i in range(len(fruits)) :
+    print(i, fruits[i])
