@@ -10,3 +10,9 @@ print()
 # What if we want to print both the index and the value?
 for i in range(len(fruits)) :
     print(i, fruits[i])
+
+print()
+numbers = [10, 20, 30, 40]
+for num in numbers:
+    print(num * 2)
+# output : 20, 40, 60, 80
