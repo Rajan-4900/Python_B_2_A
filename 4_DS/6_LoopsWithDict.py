@@ -44,3 +44,14 @@ for subject, marks in marks.items():
     total += marks
 
 print("Total Marks = ", total)      # output/ 250
+
+print()
+mark = {
+    "Maths" : 80,
+    "Science" : 70,
+    "English" : 90 
+}
+total1 = 0
+for sub, mark in mark.items():
+    total1 += mark
+print("Total Marks Is = ", total1)
