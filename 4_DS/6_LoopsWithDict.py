@@ -55,3 +55,15 @@ total1 = 0
 for sub, mark in mark.items():
     total1 += mark
 print("Total Marks Is = ", total1)
+
+print()
+marksSub = {
+    "Maths" : 60,
+    "Science" : 80,
+    "English" : 100
+}
+sum = 0
+for subj in marksSub.values():
+    sum += subj
+average = sum / len(marksSub)
+print(average)
