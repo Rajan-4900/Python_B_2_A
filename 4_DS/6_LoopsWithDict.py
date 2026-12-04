@@ -25,3 +25,22 @@ students = {
 
 for key_std, value_std in students.items():
     print(key_std, value_std)
+
+# Remember:
+# - print(key) → name, age, course
+# - print(student[key]) → Rajan, 24, CSE
+
+print()
+# Calculate total marks using a Dictionary
+# Imagine we have a student's marks in three subjects.
+marks = {
+    "Python" : 85,
+    "Java" : 75,
+    "SQL" : 90
+}
+
+total = 0
+for subject, marks in marks.items():
+    total += marks
+
+print("Total Marks = ", total)      # output/ 250
