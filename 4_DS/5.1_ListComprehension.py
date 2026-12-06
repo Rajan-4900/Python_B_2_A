@@ -20,3 +20,18 @@ print(number)
 
 numbers = [i for i in range(1, 6)]
 print(numbers)
+
+print()
+
+# List Comprehension with an operation
+# Suppose we want to multiply every number by 2.
+num = [1,2,3,4,5]
+result = []
+for numb in num :
+    result.append(numb * 2)
+print(result)
+
+# with List comprehension:
+numbs = [1,2,3,4,5]
+results = [nums * 2 for nums in numbs]
+print(result)
