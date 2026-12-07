@@ -35,3 +35,14 @@ print(result)
 numbs = [1,2,3,4,5]
 results = [nums * 2 for nums in numbs]
 print(result)
+
+print()
+# List Comprehension with if condition
+# We can also filter values using an if condition.
+# Example: Get only even numbers.
+integer = [1,2,3,4,5,6,7,8,9,10]
+resultEven = [ev % 2 == 0 for ev in integer]
+print(resultEven)
+
+resultEv = [evn for evn in integer if evn % 2 == 0]
+print(resultEv)
