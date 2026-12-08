@@ -46,3 +46,13 @@ print(resultEven)
 
 resultEv = [evn for evn in integer if evn % 2 == 0]
 print(resultEv)
+
+print()
+# List Comprehension with if-else
+# We can use if-else to decide what value should be added to the new list.
+
+# [ value_if_true  if  condition  else  value_if_false  for  item  in  iterable ]
+
+num1 = [1,2,3,4,5,6,7,8,9,10]
+result1 = ["Even" if nums1 % 2 == 0 else "Odd" for nums1 in num1]
+print(result1)
