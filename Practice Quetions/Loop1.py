@@ -14,18 +14,17 @@ passed = 0
 failed = 0
 total = 0
 for mark in marks :
-    print(mark)
+    print(f"Marks : {mark}")
     total += mark
 
     if mark >= 35:
         passed += 1
     else :
-        failed -= 1
-avg = total/mark
+        failed += 1
+avg = total/ len(marks)
 
 print()
-print(passed)
-print(failed)
-print(total)
-print(avg)
-    
+print(f"Passed Student: {passed}")
+print(f"Failed Student: {failed}")
+print(f"Total Marks: {total}")
+print(f"Average Marks: {avg}")
