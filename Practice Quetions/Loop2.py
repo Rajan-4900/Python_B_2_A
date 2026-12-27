@@ -30,3 +30,35 @@ print(f"Total Odd Number : {odd_count}")
 print(f"Sum Of Even : {even_sum}")
 print(f"Sum Of Odd : {odd_sum}")
 print(f"Total Sum  : {total}")
+
+print()
+print()
+numb = [10, -5, 0, 20, -8, 15, 0, -3]
+# Using a for loop:
+# 1. Count positive numbers.
+# 2. Count negative numbers.
+# 3. Count zeros.
+# 4. Calculate the sum of positive numbers.
+# 5. Calculate the sum of negative numbers.
+
+pos_count = 0
+neg_count = 0
+zero_count = 0
+pos_sum = 0
+neg_sum = 0
+
+for nums in numb :
+    if nums == 0 :
+        zero_count += 1
+    elif nums > 0 :
+        pos_count += 1
+        pos_sum += nums
+    else :
+        neg_count += 1
+        neg_sum += nums       
+
+print(f"Positive Count : {pos_count}")
+print(f"Negetive Count : {neg_count}")
+print(f"Positive Sum : {pos_sum}")
+print(f"Negetive Sum : {neg_sum}")
+print(f"Count Zero : {zero_count}")
